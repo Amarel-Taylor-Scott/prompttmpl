@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompttmpl"
+version = "0.1.0"
+description = "A tiny, dependency-free prompt template engine — named placeholders with defaults, conditional sections, loops, and partials/includes, plus required-variable validation and a file-backed registry. Stdlib only, not Jinja."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["llm", "prompt", "template", "prompt-engineering", "rendering"]
+dependencies = []
+
+[project.scripts]
+prompttmpl = "prompttmpl.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["prompttmpl"]
