@@ -1,0 +1,58 @@
+[
+ {
+  "expect": {
+   "text": "Hi Ada, hello!"
+  },
+  "inputs": {
+   "template": "Hi {name}, {greeting?hello}!",
+   "variables": {
+    "name": "Ada"
+   }
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "text": "You are a concise assistant.\nRules:\n- be terse\n- cite sources\n"
+  },
+  "inputs": {
+   "template": "You are a {role}.\n{?rules}Rules:\n{#rules}- {.}\n{/rules}{/rules}",
+   "variables": {
+    "role": "concise assistant",
+    "rules": [
+     "be terse",
+     "cite sources"
+    ]
+   }
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "text": "Dear customer,\nThanks!\n-- Lee"
+  },
+  "inputs": {
+   "partials": {
+    "sig": "\n-- {author}"
+   },
+   "template": "Dear {name?customer},\n{body}{>sig}",
+   "variables": {
+    "author": "Lee",
+    "body": "Thanks!"
+   }
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "text": "terse {literal}"
+  },
+  "inputs": {
+   "template": "{^verbose}terse{/verbose} {{literal}}",
+   "variables": {
+    "verbose": false
+   }
+  },
+  "parameters": {}
+ }
+]

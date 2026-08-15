@@ -1,0 +1,31 @@
+[
+ {
+  "expect": {
+   "missing": [
+    "body",
+    "subject"
+   ],
+   "valid": false
+  },
+  "inputs": {
+   "template": "Subject: {subject}\n\nDear {name?customer},\n{body}",
+   "variables": {
+    "name": "Lee"
+   }
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "missing": [],
+   "valid": true
+  },
+  "inputs": {
+   "template": "Hi {name}",
+   "variables": {
+    "name": "Ada"
+   }
+  },
+  "parameters": {}
+ }
+]

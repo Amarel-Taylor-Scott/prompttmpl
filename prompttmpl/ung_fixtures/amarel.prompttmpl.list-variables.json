@@ -1,0 +1,27 @@
+[
+ {
+  "expect": {
+   "variables": [
+    "body",
+    "name",
+    "subject"
+   ]
+  },
+  "inputs": {
+   "template": "Subject: {subject}\n\nDear {name?customer},\n{body}"
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "variables": [
+    "role",
+    "rules"
+   ]
+  },
+  "inputs": {
+   "template": "You are a {role}.\n{?rules}Rules:\n{#rules}- {.}\n{/rules}{/rules}"
+  },
+  "parameters": {}
+ }
+]
