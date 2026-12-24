@@ -1,0 +1,14 @@
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/README.md#cli", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/README.md#layout", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/README.md#partials--the-file-registry", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/README.md#reusable-templates--validation", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/README.md#strict-vs-lenient", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/README.md#syntax", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/prompttmpl", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/prompttmpl/__init__.py", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/prompttmpl/cli.py", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/prompttmpl/registry.py", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/prompttmpl/render.py", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/prompttmpl/template.py", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/prompttmpl/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompttmpl/tests", "to": "github:Amarel-Taylor-Scott/prompttmpl", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

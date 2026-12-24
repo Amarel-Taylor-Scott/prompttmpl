@@ -1,0 +1,30 @@
+# prompttmpl
+
+> Tiny dependency-free prompt template engine: placeholders+defaults, conditionals, loops, partials, variable validation, file registry. Stdlib only. A tiny, dependency-free prompt template engine, stdlib only, not Jinja.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Syntax](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/README.md#syntax): Sections nest arbitrarily (loops in conditionals, conditionals in loops, …).
+- [Strict vs. lenient](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/README.md#strict-vs-lenient): strict=True raises (naming the variable) for any {name} with no default. A default always satisfies strict mode.
+- [Reusable templates & validation](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/README.md#reusable-templates--validation): .variables() reports referenced names (loop/section names included, loop-body fields excluded as element-scoped).
+- [Partials & the file registry](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/README.md#partials--the-file-registry): Point a Registry at a directory of .txt / .md / .prompt files. Each becomes a template keyed by its filename stem, and every template can {>include} any other:
+- [CLI](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/README.md#cli): render writes the result to stdout with no trailing newline (the template owns its whitespace). --json loads a vars file; repeated --var K=V override it.
+- [Layout](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/README.md#layout): MIT. Stdlib only, no dependencies, no network, no API keys.
+
+## Parts
+
+- [prompttmpl/__init__.py](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/prompttmpl/__init__.py): prompttmpl, a tiny, dependency-free prompt template engine. File prompttmpl/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/prompttmpl/cli.py): prompttmpl CLI, render prompt templates from the shell. File prompttmpl/cli.py.
+- [registry.py](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/prompttmpl/registry.py): Registry, load a directory of prompt files as named templates. File prompttmpl/registry.py.
+- [render.py](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/prompttmpl/render.py): The prompt template renderer, a tiny, string-aware substitution engine. File prompttmpl/render.py.
+- [template.py](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/prompttmpl/template.py): Template, a compiled, reusable prompt template. File prompttmpl/template.py.
+- [ung_nodes.py](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/prompttmpl/ung_nodes.py): UNG node adapters for prompttmpl: pure, JSON-port wrappers over the public API. File prompttmpl/ung_nodes.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/prompttmpl/blob/main/graph/connections.jsonl): what belongs to what
